@@ -57,12 +57,22 @@ My services, prices and 15 example sites are on **[bengallagher.dev](https://ben
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/BenGallagh42/matcha-app">Matcha</a></h3>
+      <p align="center">Dating web app: match suggestions ranked on distance, shared interests and fame rating, a map of nearby profiles, and real-time chat once two people match. Team of two; I built the frontend. React, TypeScript, Express, PostgreSQL.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/BenGallagh42/music-room-app">Music Room</a></h3>
+      <p align="center">Mobile app for parties and road trips: guests vote on what plays next, or edit a shared playlist together in real time. Team of four; I built the rooms, the voting, the shared playlist and the player. React Native, NestJS, PostgreSQL, Redis.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3 align="center"><a href="https://bengallagher.dev">bengallagher.dev</a></h3>
       <p align="center">My freelance site: websites, mobile apps, software and workflow automation for businesses, at fixed prices, with 15 example sites. In English and French.</p>
     </td>
     <td width="50%" valign="top">
       <h3 align="center">42 School: Advanced Core</h3>
-      <p align="center">Common core complete. Systems programming in C and C++ (a UNIX shell, an IRC server, a raycasting engine, a containerised web stack), finishing with ft_transcendence, a full-stack real-time app built as a five-person team.</p>
+      <p align="center">Common core complete. Systems programming in C and C++ (a UNIX shell, an IRC server, a raycasting engine, a containerised web stack), finishing with ft_transcendence, a full-stack real-time app built as a five-person team. Advanced core so far: Matcha and Music Room above, an <a href="https://github.com/BenGallagh42/hangouts-android">Android contacts and SMS app</a> in Kotlin, and an <a href="https://github.com/BenGallagh42/swifty-companion-ios">iPhone profile-search app</a> in SwiftUI.</p>
     </td>
   </tr>
 </table>
@@ -124,7 +134,6 @@ I run an automated AI music channel: hour-long genre mixes generated with Suno, 
 ![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 **AI & Automation**
