@@ -10,11 +10,7 @@
 
 ### About Me
 
-I build products with AI: web apps, mobile apps, automation pipelines and tools for businesses. The marketing side isn't a separate job: I ship the thing, then get it in front of people.
-
-Advanced core cadet at **42 School** (École 42), full common core complete. Master's degree in Marketing.
-
-Right now that means a live SaaS product taking payments, a music channel that runs itself, an AI-driven lead generation pipeline, and a series of books on Claude, in English and French.
+Master's degree in Marketing, and advanced core cadet at **42 School** (École 42) with the full common core complete. I build products with AI and handle the marketing myself: I ship the thing, then get it in front of people.
 
 > Building things that work. Shipping things that matter.
 
